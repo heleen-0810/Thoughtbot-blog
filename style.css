@@ -1,0 +1,74 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: "Roboto", sans-serif;
+}
+
+body{
+    background-color: rgb(32,19,19);
+    color: white;
+    width: 60%;
+    margin: 100px auto;
+}
+
+header h1{
+    font-size: 3.8em;
+    width: 90%;
+}
+header p{
+    font-size: 1.8em;
+    margin: 40px 0;
+    width: 80%;
+
+}
+hr{
+    margin: 40px 0;
+}
+.thoughtbot{
+    color: rgb(234,211,163);
+}
+button{
+    background: transparent;
+    color: white;
+    padding: 15px 30px;
+    font-size: 1.2em ;
+    border: 1px solid ;
+    border-radius: 30px;
+    margin-right: 10px;
+}
+.more-topics{
+    color: white;
+    font-size: 1.1em;
+}
+section{
+    padding: 2em 0;
+}
+h2{
+    font-size: 2.8em;
+}
+section p{
+    font-size: 1.5em;
+    margin: 5px;
+}
+.name{
+    font-size: 1.3em;
+    margin: 15px 0;
+}
+.field{
+    font-size: 1.2em;
+    font-weight: 700;
+}
+span{
+    color: rgb(234,211,163);
+    font-weight: 700;
+}
+.pages a{
+    color: white;
+    font-size: 1.1em;
+    margin: 0 10px;
+}
+.pages {
+    text-align: center;
+    
+}
